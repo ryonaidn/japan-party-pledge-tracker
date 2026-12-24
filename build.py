@@ -22,7 +22,7 @@ def norm_field(f):
     return "その他"
 data = []
 for fn in sorted(glob.glob(str(root / "research" / "*.json"))):
-    if pathlib.Path(fn).name == "discussion-progress.json":
+    if pathlib.Path(fn).name in ("discussion-progress.json", "bills-2026-spring.json", "bills-2026-autumn.json", "contribution-class.json"):
         continue
     data += json.loads(pathlib.Path(fn).read_text(encoding="utf-8"))
 _order = {}
@@ -84,6 +84,67 @@ for o in overrides:
     applied += 1
 print("discussion overrides applied", applied)
 print("stages", Counter(d["stage"] for d in data))
+
+# --- 棚ぼた／貢献区分（v1.4で追加） ---
+# 達成・一部達成について、自ら貢献／共同で貢献／棚ぼた／判定不能を付ける。
+# 与党（自民=政府実施主体、維新=連立与党）は共同・自らとし、野党分は
+# research/contribution-class.json（公式記録で確認できた関与のみ貢献）を使う。
+contrib = {(c["party"], c["pledge"]): c for c in json.loads((root / "research" / "contribution-class.json").read_text(encoding="utf-8"))}
+for d in data:
+    if d["status"] not in ("達成", "一部達成"):
+        d["contribCategory"] = ""; d["contribNote"] = ""; d["contribUrl"] = ""
+    elif d["party"] == "自由民主党":
+        d["contribCategory"] = "自ら貢献"
+        d["contribNote"] = "政府・与党として法案提出・予算・制度決定の実施主体。"
+        d["contribUrl"] = d["evidenceUrl"]
+    elif d["party"] == "日本維新の会":
+        d["contribCategory"] = "共同で貢献"
+        d["contribNote"] = "連立与党として政府の法案提出・制度決定に共同で関与。"
+        d["contribUrl"] = d["evidenceUrl"]
+    else:
+        c = contrib.get((d["party"], d["pledge"]))
+        assert c is not None, f"contribution class missing: {d['party']} {d['pledge']}"
+        d["contribCategory"] = c["category"]; d["contribNote"] = c["note"]; d["contribUrl"] = c["url"]
+print("contrib categories", Counter(d["contribCategory"] for d in data if d["contribCategory"]))
+
+# --- 法案の賛否・貢献率（v1.4で追加） ---
+# 貢献率 = 各主体の点数 / その法案で配分された総点数。
+# 点数: 提出・共同提出25（提出主体で等分。内閣提出は連立与党の自民・維新で等分）、
+# 修正・附帯決議25（採択された修正・決議の提案主体で等分。なければ配分なし）、
+# 議論20（委員会質疑・討論の関与を確認できた主体で等分）、
+# 賛成票30（賛成した主体の衆院議席数で按分。反対・棄権・未確認は0。
+# 賛成したこと自体は成立への寄与として数えるが、反対側も修正・議論で点を得る）。
+HOUSE_SEATS = {"自由民主党":316,"中道改革連合":49,"日本維新の会":36,"国民民主党":28,
+ "参政党":15,"チームみらい":11,"日本共産党":4,"れいわ新選組":1,
+ "減税日本・ゆうこく連合":1,"日本保守党":0,"社会民主党":0}
+bills = []
+for fn in ("bills-2026-spring.json", "bills-2026-autumn.json"):
+    bills += json.loads((root / "research" / fn).read_text(encoding="utf-8"))
+for b in bills:
+    pts = {p: {"proposal":0.0,"amendment":0.0,"discussion":0.0,"vote":0.0} for p in party_order}
+    if b["proposers"]:
+        for p in b["proposers"]: pts[p]["proposal"] += 25/len(b["proposers"])
+    if b["amendmentParties"]:
+        for p in b["amendmentParties"]: pts[p]["amendment"] += 25/len(b["amendmentParties"])
+    if b["discussionParties"]:
+        for p in b["discussionParties"]: pts[p]["discussion"] += 20/len(b["discussionParties"])
+    yes_seats = sum(HOUSE_SEATS[p] for p in party_order if b["stances"].get(p) == "賛成")
+    if yes_seats:
+        for p in party_order:
+            if b["stances"].get(p) == "賛成":
+                pts[p]["vote"] += 30*HOUSE_SEATS[p]/yes_seats
+    total_pts = sum(sum(v.values()) for v in pts.values())
+    b["contributions"] = {}
+    for p in party_order:
+        tot = sum(pts[p].values())
+        b["contributions"][p] = {**{k: round(v,1) for k,v in pts[p].items()},
+                                 "points": round(tot,1),
+                                 "rate": round(tot/total_pts*100,1) if total_pts else 0}
+    b["totalPoints"] = round(total_pts,1)
+bills.sort(key=lambda b: b["date"])
+print("bills", len(bills), Counter(b["result"] for b in bills))
+(root / "bills.json").write_text(json.dumps(bills, ensure_ascii=False, indent=2), encoding="utf-8")
+
 data.sort(key=lambda d: (party_order.index(d["party"]), d["field"], d["pledge"]))
 assert set(d["party"] for d in data) == set(party_order)
 print("total", len(data)); print(Counter(d["party"] for d in data)); print(Counter(d["status"] for d in data))
@@ -91,7 +152,7 @@ for p in party_order:
     items = [d for d in data if d["party"] == p]
     print(p, len(items), dict(Counter(d["status"] for d in items)))
 (root / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-html = (root / "template.html").read_text(encoding="utf-8").replace("__DATA__", json.dumps(data, ensure_ascii=False))
+html = (root / "template.html").read_text(encoding="utf-8").replace("__DATA__", json.dumps(data, ensure_ascii=False)).replace("__BILLS__", json.dumps(bills, ensure_ascii=False))
 (root / "index.html").write_text(html, encoding="utf-8")
 (root / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
 (root / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ryonaidn.github.io/japan-party-pledge-tracker/</loc><lastmod>2026-12-24</lastmod></url></urlset>\n', encoding="utf-8")

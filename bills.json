@@ -1,0 +1,3296 @@
+[
+  {
+    "title": "政治資金規正法の一部を改正する法律案",
+    "date": "2026-03-02",
+    "result": "継続審議",
+    "field": "政治改革・政治資金",
+    "summary": "企業・団体献金の受け手を政党本部と都道府県単位の組織に限定し、同じ団体への献金に総枠の2割の上限を設ける受け手規制案。",
+    "proposers": [
+      "中道改革連合",
+      "国民民主党"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "中道改革連合",
+      "国民民主党"
+    ],
+    "stances": {
+      "自由民主党": "未確認",
+      "中道改革連合": "未確認",
+      "日本維新の会": "未確認",
+      "国民民主党": "未確認",
+      "参政党": "未確認",
+      "チームみらい": "未確認",
+      "日本共産党": "未確認",
+      "れいわ新選組": "未確認",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "未確認",
+      "社会民主党": "未確認"
+    },
+    "note": "中道・国民の議員立法（衆法第1号）。dateは提出日で、採決は行われていない。6月12日に政治改革特別委員会へ付託されたが第221回国会では衆議院で閉会中審査（継続審議）となったため、全主体の賛否は未確認。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE153E.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "中道改革連合": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 10.0,
+        "vote": 0.0,
+        "points": 22.5,
+        "rate": 50.0
+      },
+      "日本維新の会": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "国民民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 10.0,
+        "vote": 0.0,
+        "points": 22.5,
+        "rate": 50.0
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 45.0
+  },
+  {
+    "title": "所得税法等の一部を改正する法律案",
+    "date": "2026-03-31",
+    "result": "成立",
+    "field": "税制",
+    "summary": "基礎控除・給与所得控除の引上げ（負担開始水準178万円以上）と、復興特別所得税の一部を振り替える防衛特別所得税の創設を含む2026年度税制改正。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "反対",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "反対",
+      "チームみらい": "反対",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第3号、法律第12号）。衆院3月13日、参院3月31日賛成148・反対96で成立。参院で立憲・公明・参政が防衛特別所得税の施行凍結などを求める修正案を出したが否決。チームみらいは衆院反対、参院は賛成1・反対1に分裂。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE14D6.htm",
+    "sourceUrl2": "https://www.sangiin.go.jp/japanese/touhyoulist/221/221-0331-v012.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 24.9,
+        "points": 39.4,
+        "rate": 52.6
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.8,
+        "points": 17.3,
+        "rate": 23.1
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.2,
+        "points": 4.2,
+        "rate": 5.6
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "令和八年度一般会計予算",
+    "date": "2026-04-07",
+    "result": "成立",
+    "field": "予算・財政",
+    "summary": "一般会計総額122兆3092億円と過去最大で、社会保障・防衛・国債費がいずれも過去最大となった2026年度当初予算。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "反対",
+      "日本維新の会": "賛成",
+      "国民民主党": "反対",
+      "参政党": "反対",
+      "チームみらい": "反対",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出。衆院3月13日可決、参院4月7日賛成126・反対119で成立。参院では立憲・公明共同と国民単独の修正案はいずれも否決。チームみらいは衆院反対、参院は会派内で分裂。減税日本・ゆうこく連合は衆院で無所属のため会派態度の記録なし。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE14C2.htm",
+    "sourceUrl2": "https://seiji-mieru.com/houan/bill/221-yosan-001/",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 26.9,
+        "points": 41.4,
+        "rate": 55.2
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 3.1,
+        "points": 17.6,
+        "rate": 23.4
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "全ての国民が安心して医療を受けられる環境の整備を図るための高額療養費等の制度の在り方に係る措置に関する法律案",
+    "date": "2026-04-20",
+    "result": "継続審議",
+    "field": "社会保障・医療",
+    "summary": "高額療養費の負担上限引上げによる影響を抑えるため、生活実態などの調査を行ったうえで支給額を決めることなどを盛り込んだ野党対案。",
+    "proposers": [
+      "中道改革連合",
+      "チームみらい",
+      "日本共産党"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党"
+    ],
+    "stances": {
+      "自由民主党": "未確認",
+      "中道改革連合": "未確認",
+      "日本維新の会": "未確認",
+      "国民民主党": "未確認",
+      "参政党": "未確認",
+      "チームみらい": "未確認",
+      "日本共産党": "未確認",
+      "れいわ新選組": "未確認",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "未確認",
+      "社会民主党": "未確認"
+    },
+    "note": "中道・みらい・共産の議員立法（衆法第7号）。dateは提出日で、採決は行われていない。厚生労働委員会に付託されたが第221回国会では衆議院で閉会中審査（継続審議）となったため、全主体の賛否は未確認。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE280A.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 3.3,
+        "vote": 0.0,
+        "points": 3.3,
+        "rate": 7.4
+      },
+      "中道改革連合": {
+        "proposal": 8.3,
+        "amendment": 0.0,
+        "discussion": 3.3,
+        "vote": 0.0,
+        "points": 11.7,
+        "rate": 25.9
+      },
+      "日本維新の会": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 3.3,
+        "vote": 0.0,
+        "points": 3.3,
+        "rate": 7.4
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 3.3,
+        "vote": 0.0,
+        "points": 3.3,
+        "rate": 7.4
+      },
+      "チームみらい": {
+        "proposal": 8.3,
+        "amendment": 0.0,
+        "discussion": 3.3,
+        "vote": 0.0,
+        "points": 11.7,
+        "rate": 25.9
+      },
+      "日本共産党": {
+        "proposal": 8.3,
+        "amendment": 0.0,
+        "discussion": 3.3,
+        "vote": 0.0,
+        "points": 11.7,
+        "rate": 25.9
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 45.0
+  },
+  {
+    "title": "国家情報会議設置法案",
+    "date": "2026-05-27",
+    "result": "成立",
+    "field": "安全保障・情報",
+    "summary": "内閣に国家情報会議と国家情報局を設置し、関係省庁の情報を集約・総合分析して政策判断に活用するインテリジェンス機能の司令塔を置く法律。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第24号、法律第28号）。衆院4月23日可決（中道賛成、共産のみ反対）、参院5月27日賛成187・反対58で成立。参院では立憲が反対し第三者機関の設置検討を求める修正案も否決、公明は賛成と院で割れた。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE1FCA.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 20.8,
+        "points": 35.3,
+        "rate": 47.1
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 3.2,
+        "points": 5.2,
+        "rate": 7.0
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.4,
+        "points": 16.9,
+        "rate": 22.5
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.8,
+        "points": 3.8,
+        "rate": 5.1
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.0,
+        "points": 3.0,
+        "rate": 4.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.7,
+        "points": 2.7,
+        "rate": 3.6
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "健康保険法等の一部を改正する法律案",
+    "date": "2026-05-29",
+    "result": "成立",
+    "field": "社会保障・医療",
+    "summary": "OTC類似薬の自己負担上乗せ、後期高齢者医療への金融所得の勘案、出産費用を公的医療保険で賄う分娩費・出産時一時金の創設などを盛り込む医療保険制度改革。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第25号、法律第31号）。衆院4月28日可決（中道も賛成）、参院5月29日可決・成立だが参院では立憲・公明が反対し修正案も否決されたため、中道の賛否は衆院賛成・参院反対と院で割れた。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE1FDE.htm",
+    "sourceUrl2": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/221/meisai/m221080221025.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 20.8,
+        "points": 35.3,
+        "rate": 47.1
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 3.2,
+        "points": 5.2,
+        "rate": 7.0
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.4,
+        "points": 16.9,
+        "rate": 22.5
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.8,
+        "points": 3.8,
+        "rate": 5.1
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.0,
+        "points": 3.0,
+        "rate": 4.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.7,
+        "points": 2.7,
+        "rate": 3.6
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "主要食糧の需給及び価格の安定に関する法律の一部を改正する法律案",
+    "date": "2026-07-08",
+    "result": "成立",
+    "field": "農林水産・食料",
+    "summary": "米価高騰を受け、大規模な米穀事業者に在庫の常時保有と定期報告を義務付ける民間備蓄制度を創設し、生産調整の規定を廃止して需要に応じた生産へ転換する改正食糧法。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "反対",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第48号、法律第55号）。衆院6月3日可決（中道賛成）、参院7月8日可決・成立。参院では立憲が反対、公明が賛成と割れた。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE25DA.htm",
+    "sourceUrl2": "https://policy-analytics.duckdns.org/b/kaku-221-48.html",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 21.5,
+        "points": 36.0,
+        "rate": 48.1
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 3.3,
+        "points": 5.3,
+        "rate": 7.1
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.5,
+        "points": 17.0,
+        "rate": 22.6
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.9,
+        "points": 3.9,
+        "rate": 5.2
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.8,
+        "points": 2.8,
+        "rate": 3.7
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "防災庁設置法案",
+    "date": "2026-07-13",
+    "result": "成立",
+    "field": "防災・行政組織",
+    "summary": "内閣に防災庁を置き、内閣総理大臣を長、防災大臣を置いて、事前防災から復旧・復興まで一貫した災害対応の司令塔とする法律。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "賛成",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "賛成"
+    },
+    "note": "内閣提出（閣法第13号、法律第61号）。衆院5月19日は反対会派なしで可決、参院7月13日賛成236・反対5（れいわのみ反対）で成立し、附帯決議が付された。保守は参院で1名が棄権。ほぼ全会一致に近い主要法案。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE1612.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 20.7,
+        "points": 35.2,
+        "rate": 46.9
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 3.2,
+        "points": 5.2,
+        "rate": 6.9
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.4,
+        "points": 16.9,
+        "rate": 22.5
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.8,
+        "points": 3.8,
+        "rate": 5.1
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.0,
+        "points": 3.0,
+        "rate": 4.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.7,
+        "points": 2.7,
+        "rate": 3.6
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.3,
+        "points": 2.3,
+        "rate": 3.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "公職選挙法及び特定電気通信による情報の流通によって発生する権利侵害等への対処に関する法律の一部を改正する法律案",
+    "date": "2026-07-13",
+    "result": "成立",
+    "field": "政治改革・選挙とSNS",
+    "summary": "選挙における虚偽情報への対応や生成AIコンテンツの表示、SNS事業者の必要な措置などを定める改正公職選挙法・改正情報流通プラットフォーム対処法。",
+    "proposers": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "賛成",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "賛成"
+    },
+    "note": "与野党6党の議員立法（衆法第26号、法律第58号）。衆院6月26日は反対会派なしで可決（共産の修正案は否決）、参院7月13日賛成239・反対5（れいわのみ反対）で成立。ほぼ全会一致に近い主要法案。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE2AAA.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 4.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 20.7,
+        "points": 26.8,
+        "rate": 35.8
+      },
+      "中道改革連合": {
+        "proposal": 4.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 3.2,
+        "points": 9.4,
+        "rate": 12.5
+      },
+      "日本維新の会": {
+        "proposal": 4.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.4,
+        "points": 8.5,
+        "rate": 11.4
+      },
+      "国民民主党": {
+        "proposal": 4.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.8,
+        "points": 8.0,
+        "rate": 10.7
+      },
+      "参政党": {
+        "proposal": 4.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.0,
+        "points": 7.1,
+        "rate": 9.5
+      },
+      "チームみらい": {
+        "proposal": 4.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.7,
+        "points": 6.9,
+        "rate": 9.2
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.3,
+        "points": 2.3,
+        "rate": 3.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "国旗の損壊等の処罰に関する法律案",
+    "date": "2026-07-17",
+    "result": "成立",
+    "field": "刑法・表現の自由",
+    "summary": "人に著しく不快・嫌悪の情を催させる方法で公然と国旗を損壊・除去・汚損した者を2年以下の拘禁刑または20万円以下の罰金とする国旗損壊罪を新設する法律。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会",
+      "国民民主党",
+      "参政党"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "反対",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "棄権・欠席",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "自民・維新・国民・参政の議員立法（衆法第18号、法律第69号）。衆院6月30日本会議は国会運営への反発から共同提出の国民・参政を含む全野党が採決を欠席し、自民・維新の賛成で可決。参院7月17日賛成161・反対81で成立し、国民・参政・保守は賛成、立憲・公明・共産・れいわ・社民は反対。チームみらいは衆院欠席、参院は反対1・投票なし1。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE29A2.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 6.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 24.0,
+        "points": 32.2,
+        "rate": 43.0
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "日本維新の会": {
+        "proposal": 6.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.7,
+        "points": 11.0,
+        "rate": 14.6
+      },
+      "国民民主党": {
+        "proposal": 6.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.1,
+        "points": 10.4,
+        "rate": 13.8
+      },
+      "参政党": {
+        "proposal": 6.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.1,
+        "points": 9.4,
+        "rate": 12.5
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "刑事訴訟法の一部を改正する法律案",
+    "date": "2026-07-17",
+    "result": "成立",
+    "field": "司法・再審制度",
+    "summary": "再審開始決定に対する検察官の不服申立てを十分な根拠がある場合に限り認め、裁判所による証拠提出命令などを整備する再審制度の見直し。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [
+      "自由民主党",
+      "日本維新の会",
+      "参政党"
+    ],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "反対",
+      "日本維新の会": "賛成",
+      "国民民主党": "反対",
+      "参政党": "賛成",
+      "チームみらい": "反対",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第61号、法律第67号）。衆院6月16日に自民・維新・参政の修正（見直し検討項目の追加等）のうえ可決され、検察官抗告の全面禁止などを掲げた中道・みらい・共産の議員立法（衆法第9号）は同日否決。参院7月17日賛成138・反対104で成立、7項目の附帯決議付き。チームみらいは衆院反対、参院は賛成1・反対1に分裂。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE2822.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 8.3,
+        "discussion": 2.0,
+        "vote": 25.8,
+        "points": 48.7,
+        "rate": 48.7
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 8.3,
+        "discussion": 2.0,
+        "vote": 2.9,
+        "points": 25.8,
+        "rate": 25.8
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 8.3,
+        "discussion": 2.0,
+        "vote": 1.2,
+        "points": 11.6,
+        "rate": 11.6
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      }
+    },
+    "totalPoints": 100.0
+  },
+  {
+    "title": "皇室典範等の一部を改正する法律案",
+    "date": "2026-07-17",
+    "result": "成立",
+    "field": "皇室制度",
+    "summary": "結婚した女性皇族の皇族身分保持と、旧11宮家の男系男子の養子縁組を可能にして皇族数を確保する改正皇室典範。女性・女系天皇は認めていない。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "棄権・欠席",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第64号、法律第66号）。衆院7月10日可決（共産反対、チームみらいは党議拘束なしの自由投票で賛成10・反対1・退席1）、参院7月17日賛成184・反対57で成立。参院では立憲が反対、公明が賛成と割れ、保守2名は退席した。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE2B16.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 20.8,
+        "points": 35.3,
+        "rate": 47.1
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 3.2,
+        "points": 5.2,
+        "rate": 7.0
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.4,
+        "points": 16.9,
+        "rate": 22.5
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.8,
+        "points": 3.8,
+        "rate": 5.1
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.0,
+        "points": 3.0,
+        "rate": 4.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.7,
+        "points": 2.7,
+        "rate": 3.6
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "国家社会機能継続性確保施策及び副首都の整備に係る施策の推進に関する法律案",
+    "date": "2026-07-24",
+    "result": "成立",
+    "field": "地方・防災・統治機構",
+    "summary": "大規模災害時に首都中枢機能を代替する副首都を指定し、内閣に推進本部を置いて多極分散型の経済圏形成と国家機能の継続性確保を進める副首都法。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [
+      "自由民主党",
+      "日本維新の会",
+      "チームみらい"
+    ],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "反対",
+      "日本維新の会": "賛成",
+      "国民民主党": "反対",
+      "参政党": "反対",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "反対",
+      "社会民主党": "反対"
+    },
+    "note": "自民・維新の議員立法（衆法第27号、法律第78号）。衆院7月15日に自民・維新・みらい共同修正（デジタル行政基盤等を基本理念に追加）のうえ可決。参院7月24日賛成123・反対121の2票差で成立し、特別区設置の住民投票と関係選挙の期間が重複しないよう最大限調整することなどを求める7項目の附帯決議が付された。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE2ACE.htm",
+    "sourceUrl2": "https://policy-analytics.duckdns.org/b/shu-221-27.html",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 8.3,
+        "discussion": 2.0,
+        "vote": 26.1,
+        "points": 48.9,
+        "rate": 48.9
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 8.3,
+        "discussion": 2.0,
+        "vote": 3.0,
+        "points": 25.8,
+        "rate": 25.8
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 8.3,
+        "discussion": 2.0,
+        "vote": 0.9,
+        "points": 11.2,
+        "rate": 11.2
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.0
+      }
+    },
+    "totalPoints": 100.0
+  },
+  {
+    "title": "日本国憲法の改正手続に関する法律の一部を改正する法律案",
+    "date": "2026-07-24",
+    "result": "成立",
+    "field": "憲法・政治改革",
+    "summary": "投票立会人の選任要件緩和、離島での現地開票、FM放送での改憲案広報など、国民投票の投票環境を公職選挙法にそろえる改正国民投票法。政党CM・ネット広告規制は盛り込まれなかった。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会",
+      "国民民主党",
+      "参政党"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい",
+      "日本共産党",
+      "れいわ新選組",
+      "日本保守党",
+      "社会民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "自民・維新・国民・参政の議員立法（衆法第11号、法律第73号）。衆院6月19日可決、参院7月24日可決・成立。参院憲法審査会でネット広告規制等について法改正をはじめ必要な措置を講ずることを求める附帯決議が採択された。",
+    "sourceUrl": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE28DE.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 6.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 20.8,
+        "points": 29.1,
+        "rate": 38.8
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 3.2,
+        "points": 5.2,
+        "rate": 7.0
+      },
+      "日本維新の会": {
+        "proposal": 6.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 2.4,
+        "points": 10.6,
+        "rate": 14.2
+      },
+      "国民民主党": {
+        "proposal": 6.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.8,
+        "points": 10.1,
+        "rate": 13.5
+      },
+      "参政党": {
+        "proposal": 6.2,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 1.0,
+        "points": 9.2,
+        "rate": 12.3
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.7,
+        "points": 2.7,
+        "rate": 3.6
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.0,
+        "vote": 0.0,
+        "points": 2.0,
+        "rate": 2.7
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "就業者の租税及び社会保険料による負担の軽減のために講ずべき措置に関する法律案",
+    "date": "2026-11-06",
+    "result": "否決",
+    "field": "税制・社会保障",
+    "summary": "国民民主党が所得税・社会保険料負担の軽減措置を政府に求めた対案。",
+    "proposers": [
+      "国民民主党"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "国民民主党"
+    ],
+    "stances": {
+      "自由民主党": "反対",
+      "中道改革連合": "反対",
+      "日本維新の会": "反対",
+      "国民民主党": "賛成",
+      "参政党": "反対",
+      "チームみらい": "反対",
+      "日本共産党": "反対",
+      "れいわ新選組": "未確認",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "未確認",
+      "社会民主党": "未確認"
+    },
+    "note": "国民民主党提出（衆法第1号）。衆院本会議で否決され、賛成は国民民主のみ。衆院に会派のない保守・社民、無所属扱いのれいわ・減税日本・ゆうこく連合は未確認。参院でも同名の国民民主系対案（参法第3号）が12月14日に賛成45・反対199で否決された。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36B6.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本維新の会": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "国民民主党": {
+        "proposal": 25.0,
+        "amendment": 0.0,
+        "discussion": 20.0,
+        "vote": 30.0,
+        "points": 75.0,
+        "rate": 100.0
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "一般職の職員の給与に関する法律等の一部を改正する法律案",
+    "date": "2026-11-11",
+    "result": "成立",
+    "field": "公務員給与",
+    "summary": "人事院勧告に基づき国家公務員一般職の月給を平均3.51％引き上げ、年次無給休暇を新設する。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "日本共産党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "賛成",
+      "れいわ新選組": "賛成",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "賛成"
+    },
+    "note": "内閣提出（閣法第2号）。衆院は全会一致。参院でも主要会派は賛成し、れいわ改称後のいのちの党は賛成4・反対1。減税日本・ゆうこく連合は未確認。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3442.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 20.6,
+        "points": 33.1,
+        "rate": 44.1
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 3.2,
+        "points": 3.2,
+        "rate": 4.3
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 2.3,
+        "points": 14.8,
+        "rate": 19.8
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.8,
+        "points": 1.8,
+        "rate": 2.4
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.0,
+        "points": 1.0,
+        "rate": 1.3
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.7,
+        "points": 0.7,
+        "rate": 1.0
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 20.0,
+        "vote": 0.3,
+        "points": 20.3,
+        "rate": 27.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.1,
+        "points": 0.1,
+        "rate": 0.1
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "警察官職務執行法の一部を改正する法律案",
+    "date": "2026-12-02",
+    "result": "成立",
+    "field": "治安・警察",
+    "summary": "重大犯罪の被害防止のため、裁判官の許可を得て犯人側端末へ遠隔接続し情報を複写できるようにする。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "チームみらい"
+    ],
+    "discussionParties": [
+      "中道改革連合",
+      "参政党",
+      "チームみらい",
+      "日本共産党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第15号）。参院本会議は賛成226・反対14。衆院内閣委員会では共産を除く6会派共同の附帯決議が採択されたと報じられ、参院でも附帯決議あり。れいわ改称後のいのちの党は賛成1・反対4、社民は反対1・投票なし1。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3626.htm",
+    "sourceUrl2": "https://www.sangiin.go.jp/jpn/gianjoho/ketsugi/222/futai_ind.html",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 4.2,
+        "discussion": 0.0,
+        "vote": 20.8,
+        "points": 37.5,
+        "rate": 37.5
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 4.2,
+        "discussion": 5.0,
+        "vote": 3.2,
+        "points": 12.4,
+        "rate": 12.4
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 4.2,
+        "discussion": 0.0,
+        "vote": 2.4,
+        "points": 19.0,
+        "rate": 19.0
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 4.2,
+        "discussion": 0.0,
+        "vote": 1.8,
+        "points": 6.0,
+        "rate": 6.0
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 4.2,
+        "discussion": 5.0,
+        "vote": 1.0,
+        "points": 10.2,
+        "rate": 10.2
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 4.2,
+        "discussion": 5.0,
+        "vote": 0.7,
+        "points": 9.9,
+        "rate": 9.9
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 5.0,
+        "vote": 0.0,
+        "points": 5.0,
+        "rate": 5.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 100.0
+  },
+  {
+    "title": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律案",
+    "date": "2026-12-02",
+    "result": "成立",
+    "field": "エネルギー安全保障",
+    "summary": "ホルムズ海峡など指定水路への依存を下げる原油輸送計画に交付金を支給する。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "賛成",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "賛成"
+    },
+    "note": "内閣提出（閣法第11号、いわゆる原油等調達多角化法）。参院本会議は賛成232・反対8で、反対は共産のみが会派として確認できた。れいわ改称後のいのちの党は賛成4・反対1。特定貨物・船舶保険法案と合わせた附帯決議が参院で採択されたが提出政党は未確認。補正予算そのものではなく、2026年度第2次補正予算案は12月24日時点で未提出・未成立のため対象外。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE34F6.htm",
+    "sourceUrl2": "https://www.sangiin.go.jp/jpn/gianjoho/ketsugi/222/futai_ind.html",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 20.8,
+        "points": 33.3,
+        "rate": 60.5
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 3.2,
+        "points": 3.2,
+        "rate": 5.9
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 2.4,
+        "points": 14.9,
+        "rate": 27.0
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.8,
+        "points": 1.8,
+        "rate": 3.3
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.0,
+        "points": 1.0,
+        "rate": 1.8
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.7,
+        "points": 0.7,
+        "rate": 1.3
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.1,
+        "points": 0.1,
+        "rate": 0.1
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 55.0
+  },
+  {
+    "title": "重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律案",
+    "date": "2026-12-11",
+    "result": "成立",
+    "field": "安全保障・土地規制",
+    "summary": "自衛隊・海保施設周辺など規制区域内の土地・建物取得に国の事前許可を義務付ける。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "中道改革連合",
+      "チームみらい",
+      "日本共産党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "未確認",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第18号）。参院本会議は賛成186・反対56。衆院統一会派『中道』は賛成したが、参院では立憲民主が反対・公明が賛成と割れたため中道改革連合は未確認とした。れいわ改称後のいのちの党は参院で賛成1・反対4のため反対とした。衆参両院で基準明確化等を求める附帯決議が採択されたが、提出政党は確認できずamendmentPartiesは空。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36CA.htm",
+    "sourceUrl2": "https://www.sangiin.go.jp/jpn/gianjoho/ketsugi/222/futai_ind.html",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 23.3,
+        "points": 35.8,
+        "rate": 47.8
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 6.7,
+        "vote": 0.0,
+        "points": 6.7,
+        "rate": 8.9
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 2.7,
+        "points": 15.2,
+        "rate": 20.2
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 2.1,
+        "points": 2.1,
+        "rate": 2.8
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.1,
+        "points": 1.1,
+        "rate": 1.5
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 6.7,
+        "vote": 0.8,
+        "points": 7.5,
+        "rate": 10.0
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 6.7,
+        "vote": 0.0,
+        "points": 6.7,
+        "rate": 8.9
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "法人等の実質的支配者に係る情報の把握等に関する法律案",
+    "date": "2026-12-11",
+    "result": "成立",
+    "field": "経済・マネーロンダリング対策",
+    "summary": "法人の実質的支配者情報を把握・記録する情報ファイル制度を新設する。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第19号）。参院本会議は賛成227・反対15。衆院では共産のみ反対。れいわ改称後のいのちの党は賛成1・反対4。参院内閣委員会で附帯決議が採択されたが提出政党は確認できずamendmentPartiesは空。関係法律整備法案も同日成立。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36DE.htm",
+    "sourceUrl2": "https://www.policy-log.jp/project/190",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 20.8,
+        "points": 33.3,
+        "rate": 60.6
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 3.2,
+        "points": 3.2,
+        "rate": 5.9
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 2.4,
+        "points": 14.9,
+        "rate": 27.0
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.8,
+        "points": 1.8,
+        "rate": 3.4
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.0,
+        "points": 1.0,
+        "rate": 1.8
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.7,
+        "points": 0.7,
+        "rate": 1.3
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 55.0
+  },
+  {
+    "title": "フュージョンエネルギーの研究開発及び利用の推進に関する法律案",
+    "date": "2026-12-11",
+    "result": "成立",
+    "field": "エネルギー・科学技術",
+    "summary": "核融合（フュージョン）エネルギーの研究開発・利用推進の基本理念と基本計画を定める。",
+    "proposers": [],
+    "amendmentParties": [],
+    "discussionParties": [],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "衆院経済産業委員長提出（衆法第4号）のためproposersは空。参院本会議は賛成227・反対15。れいわ改称後のいのちの党は賛成1・反対4。参院で附帯決議が採択されたが提出政党は未確認。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3866.htm",
+    "sourceUrl2": "https://www.policy-log.jp/project/198",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 20.8,
+        "points": 20.8,
+        "rate": 69.5
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 3.2,
+        "points": 3.2,
+        "rate": 10.8
+      },
+      "日本維新の会": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 2.4,
+        "points": 2.4,
+        "rate": 7.9
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.8,
+        "points": 1.8,
+        "rate": 6.2
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.0,
+        "points": 1.0,
+        "rate": 3.3
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.7,
+        "points": 0.7,
+        "rate": 2.4
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 30.0
+  },
+  {
+    "title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律案",
+    "date": "2026-12-14",
+    "result": "成立",
+    "field": "税制・社会保障",
+    "summary": "2027年4月から2年間、飲食料品の消費税率を8％から1％へ引き下げ、就業者負担軽減支援金を創設する。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党",
+      "参政党",
+      "日本共産党",
+      "れいわ新選組"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "反対",
+      "日本維新の会": "賛成",
+      "国民民主党": "反対",
+      "参政党": "反対",
+      "チームみらい": "反対",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "賛成",
+      "社会民主党": "反対"
+    },
+    "note": "内閣提出（閣法第1号）。参院特別委員会で12月11日に否決された後、12月14日本会議で賛成126・反対117の逆転可決。衆院では自民・維新のみ賛成。チームみらいは衆院反対、参院会派は賛否が分かれたが党所属議員は反対。れいわ新選組は2026年8月にいのちの党へ改称し、その参院会派全員が反対。中道改革連合は衆院統一会派『中道』反対、参院の立憲民主・公明も反対。減税日本・ゆうこく連合は会派としての賛否を確認できず未確認。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE342E.htm",
+    "sourceUrl2": "https://www.sangiin.go.jp/japanese/touhyoulist/222/222-1214-v001.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.9,
+        "vote": 26.9,
+        "points": 42.3,
+        "rate": 56.4
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.9,
+        "vote": 0.0,
+        "points": 2.9,
+        "rate": 3.8
+      },
+      "日本維新の会": {
+        "proposal": 12.5,
+        "amendment": 0.0,
+        "discussion": 2.9,
+        "vote": 3.1,
+        "points": 18.4,
+        "rate": 24.6
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.9,
+        "vote": 0.0,
+        "points": 2.9,
+        "rate": 3.8
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.9,
+        "vote": 0.0,
+        "points": 2.9,
+        "rate": 3.8
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.9,
+        "vote": 0.0,
+        "points": 2.9,
+        "rate": 3.8
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 2.9,
+        "vote": 0.0,
+        "points": 2.9,
+        "rate": 3.8
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "生活負担軽減給付等の実施等のために講ずべき措置に関する法律案",
+    "date": "2026-12-14",
+    "result": "否決",
+    "field": "社会保障・給付",
+    "summary": "低所得世帯への臨時給付・暫定給付と給付付き税額控除の導入を政府に求める対案。",
+    "proposers": [
+      "中道改革連合"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [],
+    "stances": {
+      "自由民主党": "反対",
+      "中道改革連合": "未確認",
+      "日本維新の会": "反対",
+      "国民民主党": "反対",
+      "参政党": "反対",
+      "チームみらい": "反対",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "反対",
+      "社会民主党": "反対"
+    },
+    "note": "立憲民主党の熊谷裕人議員外1名発議（参法第8号）で、対象11主体に立憲民主党がないためproposersは空。参院本会議は賛成42・反対202。参院では立憲民主が賛成・公明が反対と割れ、衆院採決もないため中道改革連合は未確認。減税日本・ゆうこく連合は参院に議席がなく未確認。 提出は立憲民主党議員発議のため、主体としては中道改革連合に帰属させた。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE38EA.htm",
+    "sourceUrl2": "https://www.sangiin.go.jp/japanese/touhyoulist/222/222-1214-v003.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "中道改革連合": {
+        "proposal": 25.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 25.0,
+        "rate": 100.0
+      },
+      "日本維新の会": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 25.0
+  },
+  {
+    "title": "消費税の税率を当分の間の措置として引き下げる等のために講ずべき措置に関する法律案",
+    "date": "2026-12-14",
+    "result": "議決不要（委員会否決）",
+    "field": "税制",
+    "summary": "消費税率を当分の間一律5％へ引き下げ、インボイス制度を廃止する措置を政府に求める対案。",
+    "proposers": [
+      "参政党"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "参政党"
+    ],
+    "stances": {
+      "自由民主党": "未確認",
+      "中道改革連合": "未確認",
+      "日本維新の会": "未確認",
+      "国民民主党": "未確認",
+      "参政党": "賛成",
+      "チームみらい": "未確認",
+      "日本共産党": "未確認",
+      "れいわ新選組": "未確認",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "未確認",
+      "社会民主党": "未確認"
+    },
+    "note": "参政党の神谷宗幣議員外1名発議（参法第2号）。参院特別委員会で12月11日に否決され、政府案成立に伴い12月14日本会議では議決を要しないものとなった。本会議採決がないため、提出した参政党以外は未確認とした。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE3762.htm",
+    "sourceUrl2": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222002.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本維新の会": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "参政党": {
+        "proposal": 25.0,
+        "amendment": 0.0,
+        "discussion": 20.0,
+        "vote": 30.0,
+        "points": 75.0,
+        "rate": 100.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "現行の衆議院選挙制度の見直しのための公職選挙法の一部を改正する等の法律案",
+    "date": "2026-12-23",
+    "result": "成立",
+    "field": "政治改革・選挙制度",
+    "summary": "衆院比例代表定数を31削減して総定数を434とし、配分方式を修正サン＝ラグ式へ改める。",
+    "proposers": [
+      "自由民主党",
+      "日本維新の会",
+      "国民民主党"
+    ],
+    "amendmentParties": [],
+    "discussionParties": [
+      "自由民主党",
+      "中道改革連合",
+      "日本維新の会",
+      "国民民主党"
+    ],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "反対",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "反対",
+      "チームみらい": "反対",
+      "日本共産党": "反対",
+      "れいわ新選組": "反対",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "反対",
+      "社会民主党": "反対"
+    },
+    "note": "自民・維新・国民民主の共同提出（衆法第3号）。参院本会議は賛成145・反対99。衆院でも提出3党のみ賛成し、中道・参政・みらい・共産は反対。れいわは改称後のいのちの党が参院で反対。減税日本・ゆうこく連合は未確認。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE378A.htm",
+    "sourceUrl2": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222090222003.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 8.3,
+        "amendment": 0.0,
+        "discussion": 5.0,
+        "vote": 24.9,
+        "points": 38.3,
+        "rate": 51.0
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 5.0,
+        "vote": 0.0,
+        "points": 5.0,
+        "rate": 6.7
+      },
+      "日本維新の会": {
+        "proposal": 8.3,
+        "amendment": 0.0,
+        "discussion": 5.0,
+        "vote": 2.8,
+        "points": 16.2,
+        "rate": 21.6
+      },
+      "国民民主党": {
+        "proposal": 8.3,
+        "amendment": 0.0,
+        "discussion": 5.0,
+        "vote": 2.2,
+        "points": 15.5,
+        "rate": 20.7
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 75.0
+  },
+  {
+    "title": "スポーツ競技不正対策の推進に関する法律案",
+    "date": "2026-12-23",
+    "result": "成立",
+    "field": "スポーツ",
+    "summary": "八百長などスポーツ競技の不正操作を禁止し、国の通報・相談体制と推進会議を整備する。",
+    "proposers": [],
+    "amendmentParties": [],
+    "discussionParties": [],
+    "stances": {
+      "自由民主党": "賛成",
+      "中道改革連合": "賛成",
+      "日本維新の会": "賛成",
+      "国民民主党": "賛成",
+      "参政党": "賛成",
+      "チームみらい": "賛成",
+      "日本共産党": "賛成",
+      "れいわ新選組": "未確認",
+      "減税日本・ゆうこく連合": "未確認",
+      "日本保守党": "未確認",
+      "社会民主党": "未確認"
+    },
+    "note": "衆院文部科学委員長提出（衆法第7号）のためproposersは空。衆院は全会一致で、主要7会派の賛成を確認。参院本会議で12月23日に成立したが、れいわ（いのちの党）・減税日本・ゆうこく連合・保守・社民の会派別賛否は確認できず未確認。",
+    "sourceUrl": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE390A.htm",
+    "contributions": {
+      "自由民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 20.7,
+        "points": 20.7,
+        "rate": 68.8
+      },
+      "中道改革連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 3.2,
+        "points": 3.2,
+        "rate": 10.7
+      },
+      "日本維新の会": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 2.4,
+        "points": 2.4,
+        "rate": 7.8
+      },
+      "国民民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.8,
+        "points": 1.8,
+        "rate": 6.1
+      },
+      "参政党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 1.0,
+        "points": 1.0,
+        "rate": 3.3
+      },
+      "チームみらい": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.7,
+        "points": 0.7,
+        "rate": 2.4
+      },
+      "日本共産党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.3,
+        "points": 0.3,
+        "rate": 0.9
+      },
+      "れいわ新選組": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "減税日本・ゆうこく連合": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "日本保守党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      },
+      "社会民主党": {
+        "proposal": 0.0,
+        "amendment": 0.0,
+        "discussion": 0.0,
+        "vote": 0.0,
+        "points": 0.0,
+        "rate": 0.0
+      }
+    },
+    "totalPoints": 30.0
+  }
+]

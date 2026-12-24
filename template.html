@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全国政党 公約達成状況一覧｜2026年12月24日時点</title>
+<meta name="description" content="全国の主要政党の公約と達成状況を、出典付きで一覧確認できるページです。">
+<style>
+:root{--ink:#20242a;--muted:#626a75;--line:#d8dde3;--paper:#f7f5ef;--card:#fff;--accent:#315c7a;--green:#1f7a4d;--lime:#6a8f1f;--amber:#a66a00;--red:#a83a32;--gray:#6b7280}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.65}
+a{color:var(--accent)}header{background:#fff;border-bottom:3px solid var(--ink)} .wrap{max-width:1180px;margin:auto;padding:0 20px}
+.masthead{padding:34px 0 24px}.kicker{font-size:.82rem;letter-spacing:.14em;color:var(--muted);font-weight:700}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(2rem,5vw,3.4rem);line-height:1.2;margin:.25em 0}.lead{max-width:820px;color:#3d454f}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.meta span{border:1px solid var(--line);background:#fbfaf7;padding:5px 10px;border-radius:999px;font-size:.9rem}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line)}nav a{color:var(--ink);text-decoration:none;font-weight:700}
+main{padding:28px 0 50px}section{margin:34px 0}h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.7rem;border-bottom:2px solid var(--ink);padding-bottom:6px}
+.note{background:#fff;border-left:4px solid var(--accent);padding:14px 16px}.small{font-size:.9rem;color:var(--muted)}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.party-card{background:var(--card);border:1px solid var(--line);padding:16px;border-radius:6px}
+.party-card h3{margin:0 0 4px;font-size:1.15rem}.bar{display:flex;height:12px;overflow:hidden;border-radius:999px;background:#eceff2;margin:12px 0}.bar i{display:block}
+.counts{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:.92rem}.filters{background:#fff;border:1px solid var(--line);padding:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;border-radius:6px}
+label{font-weight:700;font-size:.9rem}select,input{width:100%;margin-top:5px;padding:10px;border:1px solid #aeb7c2;border-radius:4px;background:#fff;font:inherit}
+.result-line{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:16px 0}button{padding:9px 14px;border:1px solid var(--ink);background:#fff;border-radius:4px;cursor:pointer;font:inherit}
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line)}table{width:100%;border-collapse:collapse;min-width:980px}th,td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}th{background:#eef1f3;font-size:.88rem;white-space:nowrap}
+td.party{font-weight:700;white-space:nowrap}.badge{display:inline-block;padding:2px 9px;border-radius:999px;color:#fff;font-weight:700;font-size:.85rem;white-space:nowrap}
+.s-達成{background:var(--green)}.s-一部達成{background:var(--lime)}.s-進行中{background:var(--amber)}.s-未達成{background:var(--red)}.s-判定保留{background:var(--gray)}
+.sources{font-size:.88rem}.sources a{display:block;margin:2px 0}.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.defs div{background:#fff;border:1px solid var(--line);padding:13px;border-radius:6px}
+footer{border-top:1px solid var(--line);background:#fff;padding:24px 0 34px;color:var(--muted);font-size:.9rem}.version{text-align:right;margin-top:18px}
+@media(max-width:760px){.wrap{padding:0 14px}.filters{grid-template-columns:1fr 1fr}.table-wrap{overflow:visible;border:0;background:transparent}table{min-width:0}thead{display:none}tbody,tr,td{display:block}tr{background:#fff;border:1px solid var(--line);margin:0 0 14px;padding:8px 12px;border-radius:6px}td{border:0;padding:7px 0}td:before{content:attr(data-label);display:block;color:var(--muted);font-size:.78rem;font-weight:700}.result-line{align-items:flex-start;flex-direction:column}}
+@media(max-width:460px){.filters{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="masthead">
+<div class="kicker">POLICY TRACKER / JAPAN</div>
+<h1>全国政党 公約達成状況一覧</h1>
+<p class="lead">国会に議席を持つ主要政党の公約を、実施された制度や法律などの根拠とあわせて確認するための一覧です。賛否を示すものではなく、公約内容がどこまで実現したかを同じ判定基準で整理しています。</p>
+<div class="meta"><span>基準日：2026年12月24日</span><span>対象：主要8党</span><span id="totalMeta">収録：集計中</span><span>各党5件</span></div>
+</div>
+<nav><a href="#summary">政党別集計</a><a href="#list">公約一覧</a><a href="#method">判定方法</a><a href="#scope">対象と限界</a></nav>
+</div></header>
+<main class="wrap">
+<section id="scope"><h2>対象と読み方</h2>
+<div class="note"><p><strong>対象政党：</strong>自由民主党、日本維新の会、国民民主党、公明党、立憲民主党、参政党、チームみらい、日本共産党。</p>
+<p>2026年2月衆院選の公約を基本とし、公明党と立憲民主党は同選挙を中道改革連合として戦ったため、自党名で戦った直近の2025年参院選公約を用いました。各党の主要公約から5件ずつを選んでおり、全公約の網羅ではありません。</p>
+<p>政権公約は政府の政策として実施できる一方、野党公約は法案提出や協議だけでは実現しません。そのため、割合は政党の優劣を単純に比べる数字ではなく、収録した公約の進み具合を見るための集計です。また、複数党の合意で実現した政策もあり、判定は特定政党の貢献度を示すものではありません。</p></div>
+</section>
+<section id="summary"><h2>政党別集計</h2><p class="small">収録した各党5件の内訳です。割合は収録件数を分母にしています。</p><div id="summary" class="summary"></div></section>
+<section id="list"><h2>公約一覧</h2>
+<div class="filters">
+<label>政党<select id="partyFilter"><option value="">すべての政党</option></select></label>
+<label>達成状況<select id="statusFilter"><option value="">すべての状況</option></select></label>
+<label>分野<select id="fieldFilter"><option value="">すべての分野</option></select></label>
+<label>キーワード<input id="keyword" type="search" placeholder="例：消費税、教育、年金"></label>
+</div>
+<div class="result-line"><strong id="resultCount"></strong><button id="reset" type="button">絞り込みをリセット</button></div>
+<div class="table-wrap"><table><thead><tr><th>政党</th><th>分野</th><th>公約内容</th><th>達成状況</th><th>根拠</th><th>出典</th><th>確認日</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="empty" class="note" hidden>条件に合う公約はありません。絞り込みを変えてみてください。</p>
+</section>
+<section id="method"><h2>判定方法</h2><div class="defs">
+<div><span class="badge s-達成">達成</span><p>公約の中核が法律・制度・給付などとして実施済み。</p></div>
+<div><span class="badge s-一部達成">一部達成</span><p>対象・金額・時期などが公約より縮小して実施、または一部だけ実現。</p></div>
+<div><span class="badge s-進行中">進行中</span><p>法律成立、制度設計、政府検討などが進んだが、施行・実施が将来。</p></div>
+<div><span class="badge s-未達成">未達成</span><p>基準日時点で制度化・実施されていない。</p></div>
+<div><span class="badge s-判定保留">判定保留</span><p>公約の期限が先、または根拠を十分に確認できず断定できない。</p></div>
+</div>
+<p>出典は各党の公式公約、国会、政府・自治体の公式資料を優先しました。法案提出や検討開始だけでは「達成」とせず、成立・施行・実施を区別しています。</p>
+</section>
+</main>
+<footer><div class="wrap"><p>このページは公的機関や政党の公式サイトではありません。判定は2026年12月24日時点の公開資料に基づく整理です。最新情報は各出典で確認してください。</p><p class="version">バージョン v1.0</p></div></footer>
+<script>
+const DATA = __DATA__;
+const statuses=["達成","一部達成","進行中","未達成","判定保留"];
+const colors={"達成":"#1f7a4d","一部達成":"#6a8f1f","進行中":"#a66a00","未達成":"#a83a32","判定保留":"#6b7280"};
+const parties=[...new Set(DATA.map(d=>d.party))];
+const fields=[...new Set(DATA.map(d=>d.field))].sort((a,b)=>a.localeCompare(b,"ja"));
+function fill(id,values){const el=document.getElementById(id);values.forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;el.appendChild(o)})}
+fill("partyFilter",parties);fill("statusFilter",statuses);fill("fieldFilter",fields);
+document.getElementById("totalMeta").textContent=`収録：${DATA.length}件`;
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function renderSummary(){
+ document.getElementById("summary").innerHTML=parties.map(p=>{
+  const items=DATA.filter(d=>d.party===p);const counts=Object.fromEntries(statuses.map(s=>[s,items.filter(d=>d.status===s).length]));
+  const done=counts["達成"]+counts["一部達成"];
+  return `<article class="party-card"><h3>${esc(p)}</h3><div class="small">収録 ${items.length}件／達成・一部達成 ${done}件（${Math.round(done/items.length*100)}%）</div><div class="bar">${statuses.map(s=>`<i style="width:${counts[s]/items.length*100}%;background:${colors[s]}" title="${s} ${counts[s]}件"></i>`).join("")}</div><div class="counts">${statuses.map(s=>`<span>${s}</span><strong>${counts[s]}件・${Math.round(counts[s]/items.length*100)}%</strong>`).join("")}</div></article>`;
+ }).join("");
+}
+function render(){
+ const party=document.getElementById("partyFilter").value,status=document.getElementById("statusFilter").value,field=document.getElementById("fieldFilter").value,kw=document.getElementById("keyword").value.trim().toLowerCase();
+ const items=DATA.filter(d=>(!party||d.party===party)&&(!status||d.status===status)&&(!field||d.field===field)&&(!kw||[d.party,d.field,d.pledge,d.evidence,d.election].join(" ").toLowerCase().includes(kw)));
+ document.getElementById("resultCount").textContent=`${items.length}件を表示中（全${DATA.length}件）`;
+ document.getElementById("empty").hidden=items.length!==0;
+ document.getElementById("rows").innerHTML=items.map(d=>`<tr>
+ <td class="party" data-label="政党">${esc(d.party)}<div class="small">${esc(d.election)}</div></td>
+ <td data-label="分野">${esc(d.field)}</td>
+ <td data-label="公約内容">${esc(d.pledge)}</td>
+ <td data-label="達成状況"><span class="badge s-${esc(d.status)}">${esc(d.status)}</span></td>
+ <td data-label="根拠">${esc(d.evidence)}</td>
+ <td class="sources" data-label="出典"><a href="${esc(d.pledgeUrl)}" target="_blank" rel="noopener noreferrer">公約出典</a><a href="${esc(d.evidenceUrl)}" target="_blank" rel="noopener noreferrer">根拠出典</a>${d.evidenceUrl2?`<a href="${esc(d.evidenceUrl2)}" target="_blank" rel="noopener noreferrer">根拠出典2</a>`:""}</td>
+ <td data-label="確認日">2026-12-24</td></tr>`).join("");
+}
+["partyFilter","statusFilter","fieldFilter","keyword"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+document.getElementById("reset").addEventListener("click",()=>{["partyFilter","statusFilter","fieldFilter","keyword"].forEach(id=>document.getElementById(id).value="");render()});
+renderSummary();render();
+</script>
+</body></html>

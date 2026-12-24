@@ -25,8 +25,12 @@ for fn in sorted(glob.glob(str(root / "research" / "*.json"))):
     if pathlib.Path(fn).name == "discussion-progress.json":
         continue
     data += json.loads(pathlib.Path(fn).read_text(encoding="utf-8"))
+_order = {}
 for d in data:
     d["field"] = norm_field(d["field"])
+    # 公式公約の掲載順（主体内）。主要公約の抽出基準に使う。
+    d["order"] = _order.get(d["party"], 0)
+    _order[d["party"]] = d["order"] + 1
 
 # --- 進捗段階（v1.2で追加） ---
 # 法案成立・実施だけでなく、議論に進めたものも評価に含めるための段階表示。

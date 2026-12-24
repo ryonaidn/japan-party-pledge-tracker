@@ -16,7 +16,7 @@ nav{display:flex;gap:18px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var
 main{padding:28px 0 50px}section{margin:34px 0}h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.7rem;border-bottom:2px solid var(--ink);padding-bottom:6px}
 .note{background:#fff;border-left:4px solid var(--accent);padding:14px 16px}.small{font-size:.9rem;color:var(--muted)}
 .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.party-card{background:var(--card);border:1px solid var(--line);padding:16px;border-radius:6px}
-.party-card h3{margin:0 0 4px;font-size:1.15rem}.bar{display:flex;height:12px;overflow:hidden;border-radius:999px;background:#eceff2;margin:12px 0}.bar i{display:block}
+.party-card h3{margin:0 0 4px;font-size:1.15rem}.rates{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.rate{border:1px solid var(--line);background:#fbfaf7;padding:10px;border-radius:6px}.rate span{display:block;font-size:.82rem;color:var(--muted);font-weight:700}.rate strong{font-size:1.55rem;line-height:1.25}.rate small{display:block;color:var(--muted)}.bar{display:flex;height:12px;overflow:hidden;border-radius:999px;background:#eceff2;margin:12px 0}.bar i{display:block}
 .counts{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:.92rem}.filters{background:#fff;border:1px solid var(--line);padding:16px;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;border-radius:6px}
 label{font-weight:700;font-size:.9rem}select,input{width:100%;margin-top:5px;padding:10px;border:1px solid #aeb7c2;border-radius:4px;background:#fff;font:inherit}
 .result-line{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:16px 0}button{padding:9px 14px;border:1px solid var(--ink);background:#fff;border-radius:4px;cursor:pointer;font:inherit}
@@ -25,7 +25,9 @@ td.party{font-weight:700;white-space:nowrap}.badge{display:inline-block;padding:
 .stage-badge{display:inline-block;padding:2px 9px;border-radius:999px;border:1.5px solid var(--accent);color:var(--accent);font-weight:700;font-size:.85rem;white-space:nowrap;background:#eef4f8}.stage-note{font-size:.88rem;margin-top:6px}
 .s-達成{background:var(--green)}.s-一部達成{background:var(--lime)}.s-進行中{background:var(--amber)}.s-未達成{background:var(--red)}.s-判定保留{background:var(--gray)}
 .sources{font-size:.88rem}.sources a{display:block;margin:2px 0}.defs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.defs div{background:#fff;border:1px solid var(--line);padding:13px;border-radius:6px}
+.major-party{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px;margin:14px 0}.major-party h3{margin:0 0 10px;font-size:1.2rem}.major-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}.major-cols h4{margin:0 0 8px}.major-cols ul{margin:0;padding-left:1.1em}.major-cols li{margin:0 0 10px}.major-cols .meta-line{font-size:.85rem;color:var(--muted)}
 footer{border-top:1px solid var(--line);background:#fff;padding:24px 0 34px;color:var(--muted);font-size:.9rem}.version{text-align:right;margin-top:18px}
+@media(max-width:760px){.major-cols{grid-template-columns:1fr}}
 @media(max-width:760px){.wrap{padding:0 14px}.filters{grid-template-columns:1fr 1fr}.table-wrap{overflow:visible;border:0;background:transparent}table{min-width:0}thead{display:none}tbody,tr,td{display:block}tr{background:#fff;border:1px solid var(--line);margin:0 0 14px;padding:8px 12px;border-radius:6px}td{border:0;padding:7px 0}td:before{content:attr(data-label);display:block;color:var(--muted);font-size:.78rem;font-weight:700}.result-line{align-items:flex-start;flex-direction:column}}
 @media(max-width:460px){.filters{grid-template-columns:1fr}}
 </style>
@@ -38,7 +40,7 @@ footer{border-top:1px solid var(--line);background:#fff;padding:24px 0 34px;colo
 <p class="lead">衆議院・参議院に議席を持つ全政党について、2026年2月衆院選の公式公約の全項目を、実施された制度や法律だけでなく、国会質問・委員会審議・法案提出など議論に進めた段階も含めて確認するための一覧です。賛否を示すものではなく、公約内容がどこまで進んだかを同じ判定基準で整理しています。</p>
 <div class="meta"><span>基準日：2026年12月24日</span><span>対象：衆参両院の全政党（11主体）</span><span id="totalMeta">収録：集計中</span><span>2026年2月衆院選公約・全項目</span></div>
 </div>
-<nav><a href="#summary">政党別集計</a><a href="#list">公約一覧</a><a href="#method">判定方法</a><a href="#scope">対象と限界</a></nav>
+<nav><a href="#summary">政党別集計</a><a href="#major">政党ごとの主要公約</a><a href="#list">公約一覧</a><a href="#method">判定方法</a><a href="#scope">対象と限界</a></nav>
 </div></header>
 <main class="wrap">
 <section id="scope"><h2>対象と読み方</h2>
@@ -47,7 +49,11 @@ footer{border-top:1px solid var(--line);background:#fff;padding:24px 0 34px;colo
 <p>項目数は各党公約の書き方（詳細な箇条書きか見出し単位か）で大きく変わるため、件数や割合の単純比較には限界があります。政権公約は政府の政策として実施できる一方、野党公約は法案提出や協議だけでは実現しません。複数党の合意で実現した政策もあり、判定は特定政党の貢献度を示すものではありません。</p>
 <p>照合結果：公式公約の項目数と収録数は、中道改革連合170件、日本保守党37件、社会民主党36件、チームみらい97件、日本共産党120件などで一致を確認しました。一方、国民民主党は公式号外ビラの44件を正本とし政策各論ページの細目は未収録、参政党は詳細版公約31件で一部要旨にある政治改革項目は未確認、れいわ新選組は公式11見出し配下の箇条書き58件へ展開、減税日本・ゆうこく連合は公式公約ページが確認できずマニフェスト等の27件、といった範囲の限界があります。詳細はリポジトリのREADMEとresearchフォルダの照合メモに記録しています。</p></div>
 </section>
-<section id="summary"><h2>政党別集計</h2><p class="small">収録した全項目の内訳です。割合は収録件数を分母にしています。</p><div id="summary" class="summary"></div></section>
+<section id="summary"><h2>政党別集計</h2><p class="small">収録した全項目の内訳です。割合は収録件数を分母にしています。<strong>達成率</strong>は達成＋一部達成の割合、<strong>進展率</strong>は一歩でも前に進めたものの割合です。進展率の分子は、達成・一部達成・進行中、または判定が未達成・判定保留でも進捗段階が提起・質問／委員会・審議会で議論／法案提出／法案審議／予算・計画に反映／法案成立・制度決定／実施中／達成のいずれかで前進を確認できる項目の和集合で、同じ項目は1回だけ数えます。</p><p class="small">公約項目数の粒度は政党で大きく違うため、達成率・進展率の単純比較には限界があります。詳細な箇条書きで公約を書いた政党ほど分母が大きくなり、見出し単位の政党は割合が高く出やすくなります。</p><div id="summary" class="summary"></div></section>
+<section id="major"><h2>政党ごとの主要公約</h2>
+<p class="small">主要公約の選び方：公式公約で重点として明示された項目の有無や書き方が政党ごとに違うため、恣意的な選定を避けて、<strong>分野ごとに公式公約の掲載順で最初に出てくる項目</strong>を主要公約として機械的に抽出しました（各主体6〜11件）。公式が重点と明示したものそのものではありません。全項目は下の公約一覧で確認できます。</p>
+<p class="small">「達成できたもの」は達成・一部達成、「できていないもの」は進行中・未達成・判定保留です。進行中・判定保留は、未達成とは分けて判定と進捗段階を表示しています。</p>
+<div id="majorList"></div></section>
 <section id="list"><h2>公約一覧</h2>
 <div class="filters">
 <label>政党<select id="partyFilter"><option value="">すべての政党</option></select></label>
@@ -83,15 +89,18 @@ footer{border-top:1px solid var(--line);background:#fff;padding:24px 0 34px;colo
 <div><span class="stage-badge">未着手（確認できず）</span><p>制度化・実施も、議論に進めた公式記録も確認できなかった。</p></div>
 <div><span class="stage-badge">段階未確認</span><p>到達基準がなく達成を測れない項目で、進捗段階も確認できていない。</p></div>
 </div>
-<p class="small">更新履歴：v1.1（2026-12-24）全政党・全項目1,477件、判定内訳は達成18／一部達成149／進行中372／未達成412／判定保留526。v1.2（2026-12-24）進捗段階を追加し、未達成・判定保留の中から公式記録で議論進展を確認できた61件に段階と根拠を付けた。達成状況の判定自体は変更していない。</p>
+<p class="small">更新履歴：v1.1（2026-12-24）全政党・全項目1,477件、判定内訳は達成18／一部達成149／進行中372／未達成412／判定保留526。v1.2（2026-12-24）進捗段階を追加し、未達成・判定保留の中から公式記録で議論進展を確認できた61件に段階と根拠を付けた。達成状況の判定自体は変更していない。v1.3（2026-12-24）政党別集計に達成率と進展率（一歩でも前に進めたもの）を並べて表示し、政党ごとの主要公約（分野ごとに公式公約の掲載順で最初に出てくる項目）の達成できたもの／できていないもの一覧を追加した。判定自体は変更していない。</p>
 </section>
 </main>
-<footer><div class="wrap"><p>このページは公的機関や政党の公式サイトではありません。判定は2026年12月24日時点の公開資料に基づく整理です。最新情報は各出典で確認してください。</p><p class="version">バージョン v1.2</p></div></footer>
+<footer><div class="wrap"><p>このページは公的機関や政党の公式サイトではありません。判定は2026年12月24日時点の公開資料に基づく整理です。最新情報は各出典で確認してください。</p><p class="version">バージョン v1.3</p></div></footer>
 <script>
 const DATA = __DATA__;
 const statuses=["達成","一部達成","進行中","未達成","判定保留"];
 const stages=["達成","実施中","法案成立・制度決定","予算・計画に反映","法案審議","法案提出","委員会・審議会で議論","提起・質問","未着手（確認できず）","段階未確認"];
 const discussionStages=["法案審議","法案提出","委員会・審議会で議論","提起・質問"];
+const forwardStages=["達成","実施中","法案成立・制度決定","予算・計画に反映","法案審議","法案提出","委員会・審議会で議論","提起・質問"];
+const isForward=d=>["達成","一部達成","進行中"].includes(d.status)||forwardStages.includes(d.stage);
+const pct=(n,total)=>(n/total*100).toFixed(1);
 const colors={"達成":"#1f7a4d","一部達成":"#6a8f1f","進行中":"#a66a00","未達成":"#a83a32","判定保留":"#6b7280"};
 const parties=[...new Set(DATA.map(d=>d.party))];
 const fields=[...new Set(DATA.map(d=>d.field))].sort((a,b)=>a.localeCompare(b,"ja"));
@@ -103,7 +112,8 @@ function renderSummary(){
  document.getElementById("summary").innerHTML=parties.map(p=>{
   const items=DATA.filter(d=>d.party===p);const counts=Object.fromEntries(statuses.map(s=>[s,items.filter(d=>d.status===s).length]));
   const done=counts["達成"]+counts["一部達成"];const discussed=items.filter(d=>discussionStages.includes(d.stage)).length;
-  return `<article class="party-card"><h3>${esc(p)}</h3><div class="small">収録 ${items.length}件／達成・一部達成 ${done}件（${Math.round(done/items.length*100)}%）／議論進展を確認 ${discussed}件</div><div class="bar">${statuses.map(s=>`<i style="width:${counts[s]/items.length*100}%;background:${colors[s]}" title="${s} ${counts[s]}件"></i>`).join("")}</div><div class="counts">${statuses.map(s=>`<span>${s}</span><strong>${counts[s]}件・${Math.round(counts[s]/items.length*100)}%</strong>`).join("")}</div></article>`;
+  const forward=items.filter(isForward).length;
+  return `<article class="party-card"><h3>${esc(p)}</h3><div class="small">収録 ${items.length}件／議論進展を確認 ${discussed}件</div><div class="rates"><div class="rate"><span>達成率</span><strong>${pct(done,items.length)}%</strong><small>達成・一部達成 ${done}件</small></div><div class="rate"><span>進展率</span><strong>${pct(forward,items.length)}%</strong><small>一歩でも前に進めたもの ${forward}件</small></div></div><div class="bar">${statuses.map(s=>`<i style="width:${counts[s]/items.length*100}%;background:${colors[s]}" title="${s} ${counts[s]}件"></i>`).join("")}</div><div class="counts">${statuses.map(s=>`<span>${s}</span><strong>${counts[s]}件・${pct(counts[s],items.length)}%</strong>`).join("")}</div></article>`;
  }).join("");
 }
 let page=0;const PAGE_SIZE=50;
@@ -129,6 +139,24 @@ function render(resetPage){if(resetPage)page=0;
 document.getElementById("prevPage").addEventListener("click",()=>{page--;render()});
 document.getElementById("nextPage").addEventListener("click",()=>{page++;render()});
 document.getElementById("reset").addEventListener("click",()=>{["partyFilter","statusFilter","stageFilter","fieldFilter","keyword"].forEach(id=>document.getElementById(id).value="");render(true)});
-renderSummary();render(true);
+function majorItems(p){
+ const seen=new Set();const picked=[];
+ DATA.filter(d=>d.party===p).slice().sort((a,b)=>a.order-b.order).forEach(d=>{
+  if(seen.has(d.field))return;seen.add(d.field);picked.push(d);
+ });
+ return picked;
+}
+function majorLi(d){
+ return `<li>${esc(d.pledge)}<div class="meta-line">${esc(d.field)}／<span class="badge s-${esc(d.status)}">${esc(d.status)}</span> <span class="stage-badge">${esc(d.stage)}</span> <a href="${esc(d.evidenceUrl)}" target="_blank" rel="noopener noreferrer">根拠出典</a>${d.stageUrl?` <a href="${esc(d.stageUrl)}" target="_blank" rel="noopener noreferrer">議論進展の出典</a>`:""} <a href="${esc(d.pledgeUrl)}" target="_blank" rel="noopener noreferrer">公約出典</a></div></li>`;
+}
+function renderMajor(){
+ document.getElementById("majorList").innerHTML=parties.map(p=>{
+  const items=majorItems(p);
+  const done=items.filter(d=>["達成","一部達成"].includes(d.status));
+  const notYet=items.filter(d=>!["達成","一部達成"].includes(d.status));
+  return `<article class="major-party"><h3>${esc(p)}<span class="small">（主要公約 ${items.length}件）</span></h3><div class="major-cols"><div><h4>達成できたもの（${done.length}件）</h4>${done.length?`<ul>${done.map(majorLi).join("")}</ul>`:`<p class="small">該当なし</p>`}</div><div><h4>できていないもの（${notYet.length}件）</h4>${notYet.length?`<ul>${notYet.map(majorLi).join("")}</ul>`:`<p class="small">該当なし</p>`}</div></div></article>`;
+ }).join("");
+}
+renderSummary();renderMajor();render(true);
 </script>
 </body></html>
